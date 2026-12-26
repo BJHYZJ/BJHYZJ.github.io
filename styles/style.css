@@ -306,6 +306,13 @@ a:not([href]) {
   color: var(--accent);
 }
 
+.publication-summary {
+  margin: 6px 0 4px;
+  color: var(--muted);
+  font-size: 0.94em;
+  line-height: 1.5;
+}
+
 .publication-panel h4.red {
   margin-bottom: 8px;
   color: var(--ink);
