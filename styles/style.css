@@ -30,7 +30,7 @@ body {
 }
 
 .container {
-  max-width: 980px;
+  max-width: 1100px;
   padding-right: 24px;
   padding-left: 24px;
 }
@@ -250,7 +250,8 @@ a:not([href]) {
 
 .publication-panel .panel-body {
   padding: 0;
-  font-size: 12pt;
+  font-size: 15px;
+  line-height: 1.48;
 }
 
 .publication-panel .panel-body > hr {
@@ -258,11 +259,19 @@ a:not([href]) {
 }
 
 .publication-panel .panel-body > .row {
-  display: flex;
-  align-items: center;
+  display: grid;
+  grid-template-columns: minmax(0, 34%) minmax(0, 1fr);
+  column-gap: 26px;
+  align-items: start;
   margin: 0;
-  padding: 26px 0;
+  padding: 24px 0;
   border-bottom: 1px solid #ece8e6;
+}
+
+.publication-panel .panel-body > .row::before,
+.publication-panel .panel-body > .row::after {
+  display: none;
+  content: none;
 }
 
 .publication-panel .panel-body > .row:last-child {
@@ -271,28 +280,21 @@ a:not([href]) {
 
 .publication-panel .panel-body > .row > [class*="col-"] {
   float: none;
-}
-
-.publication-panel .panel-body > .row > .col-md-3 {
-  flex: 0 0 28%;
-  max-width: 260px;
-  padding-left: 0;
-}
-
-.publication-panel .panel-body > .row > .col-md-9 {
-  flex: 1 1 0;
-  padding-right: 0;
+  width: 100%;
+  min-width: 0;
+  padding: 0;
 }
 
 .publication-panel .panel-body img {
+  display: block;
   width: 100% !important;
-  max-width: 250px;
-  aspect-ratio: 16 / 9;
+  max-width: none;
+  height: auto;
   object-fit: contain;
-  background: #f4f5f6;
+  background: #fff;
   border: 1px solid #e6e6e6;
-  border-radius: 8px;
-  box-shadow: 0 5px 14px rgba(32, 32, 32, 0.07);
+  border-radius: 6px;
+  box-shadow: 0 3px 10px rgba(32, 32, 32, 0.05);
   transition: transform 0.18s ease, box-shadow 0.18s ease;
 }
 
@@ -307,17 +309,17 @@ a:not([href]) {
 }
 
 .publication-summary {
-  margin: 6px 0 4px;
-  color: var(--muted);
-  font-size: 0.94em;
-  line-height: 1.5;
+  margin: 5px 0 6px;
+  color: #56636d;
+  font-size: 0.95em;
+  line-height: 1.48;
 }
 
 .publication-panel h4.red {
-  margin-bottom: 8px;
+  margin-bottom: 6px;
   color: var(--ink);
   font-size: 18px;
-  line-height: 1.4;
+  line-height: 1.35;
 }
 
 ul {
@@ -434,7 +436,7 @@ li {
   }
 
   .publication-panel .panel-body img {
-    max-width: 100%;
-    margin-bottom: 16px;
+    max-width: 460px;
+    margin-bottom: 14px;
   }
 }
