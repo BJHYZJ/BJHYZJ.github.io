@@ -234,12 +234,6 @@ a:not([href]) {
   border-bottom: 1px solid var(--line);
 }
 
-.publication-panel .publication-group-heading {
-  margin: 32px 0 0;
-  padding: 0 0 16px;
-  border-bottom: 1px solid var(--line);
-}
-
 .publication-award {
   display: inline-block;
   margin-top: 4px;
